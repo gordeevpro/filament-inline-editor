@@ -1,0 +1,74 @@
+.fie-bar {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 9999;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.32);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  color: #0f172a;
+}
+
+.fie-bar__status {
+  margin: 0 4px 0 6px;
+  color: #475569;
+  font-weight: 500;
+}
+
+.fie-bar__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 0;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.fie-bar__btn--primary {
+  background: #0879f3;
+  color: #ffffff;
+}
+
+.fie-bar__btn--primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.fie-bar__link {
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #334155;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.fie-bar__link:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+[data-edit][contenteditable="true"],
+[data-edit][contenteditable="plaintext-only"] {
+  outline: 2px dashed rgba(8, 121, 243, 0.55);
+  outline-offset: 4px;
+  border-radius: 6px;
+  cursor: text;
+}
+
+[data-edit][data-edit-dirty] {
+  outline-style: solid;
+  outline-color: #0879f3;
+  background-color: rgba(8, 121, 243, 0.06);
+}

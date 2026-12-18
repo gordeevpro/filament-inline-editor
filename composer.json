@@ -1,0 +1,52 @@
+{
+    "name": "gordeevpro/filament-inline-editor",
+    "description": "Click-to-edit frontend content for Filament 5 with optimistic locking, HTML sanitization, multilingual & JSON block support, and a floating editor bar.",
+    "keywords": [
+        "laravel",
+        "filament",
+        "filamentphp",
+        "filament-plugin",
+        "inline-editor",
+        "cms",
+        "contenteditable",
+        "frontend-editing"
+    ],
+    "homepage": "https://github.com/gordeevpro/filament-inline-editor",
+    "type": "library",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "Gordeev.Pro",
+            "email": "hello@gordeev.pro",
+            "homepage": "https://gordeev.pro",
+            "role": "Top-Tier Laravel, Livewire & Filament Engineering & Design Studio"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/gordeevpro/filament-inline-editor/issues",
+        "source": "https://github.com/gordeevpro/filament-inline-editor"
+    },
+    "funding": [
+        {
+            "type": "custom",
+            "url": "https://boosty.to/gordeevpro"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "laravel/framework": "^12.0|^13.0",
+        "filament/filament": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "GordeevPro\\FilamentInlineEditor\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GordeevPro\\FilamentInlineEditor\\InlineEditorServiceProvider"
+            ]
+        }
+    }
+}
